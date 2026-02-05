@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/deals.css">
+</head>
+<body>
+    <div class="deal-page">
+
+  <div class="people-header">
+    <h1>Deals</h1>
+    <button id="openDealModal">+ New Deal</button>
+  </div>
+
+  <div class="modal hidden" id="dealModal">
+  <div class="modal-content">
+
+    <h2>Create Deal</h2>
+
+    <form id="dealForm">
+      <input id="dealTitle" placeholder="Deal Title" required />
+
+      <select id="dealRelatedTo">
+        <option>People</option>
+        <option>Organization</option>
+      </select>
+
+      <input id="dealRelatedName" placeholder="Person / Organization Name" required />
+
+      <input type="number" id="dealValue" placeholder="Deal Value" required />
+
+      <select id="dealStage">
+        <option>New</option>
+        <option>Qualification</option>
+        <option>Proposal</option>
+        <option>Negotiation</option>
+      </select>
+
+      <div class="modal-actions">
+        <button type="button" id="closeDealModal">Cancel</button>
+        <button type="submit">Save Deal</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+  <!-- DEAL LIST -->
+  <div class="deal-list">
+    <table>
+      <thead>
+        <tr>
+          <th>Deal</th>
+          <th>Related To</th>
+          <th>Value (₹)</th>
+          <th>Stage</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="dealBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- MODAL -->
+
+
+</body>
+</html>

@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/inbox.css">
+</head>
+<body>
+    <div class="mail-page">
+
+  <div class="mail-sidebar">
+    <button id="composeBtn">✉ Compose</button>
+    <ul>
+      <li onclick="loadFolder('inbox')">Inbox</li>
+      <li onclick="loadFolder('sent')">Sent</li>
+      <li onclick="loadFolder('draft')">Drafts</li>
+    </ul>
+  </div>
+
+  <div class="mail-content">
+    <h2 id="mailTitle">Inbox</h2>
+    <ul id="mailList" class="mail-list"></ul>
+  </div>
+
+</div>
+
+<!-- COMPOSE MODAL -->
+<div class="modal hidden" id="composeModal">
+  <div class="modal-content">
+
+    <h2>Compose Mail</h2>
+
+    <form id="mailForm">
+      <input id="mailTo" placeholder="To" required />
+      <input id="mailSubject" placeholder="Subject" />
+      <textarea id="mailBody" placeholder="Write your message..." rows="6"></textarea>
+
+      <div class="modal-actions">
+        <button type="button" id="saveDraft">Save Draft</button>
+        <button type="submit">Send</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+</body>
+</html>

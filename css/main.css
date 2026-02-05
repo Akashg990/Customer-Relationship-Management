@@ -1,0 +1,306 @@
+*
+{
+    margin: 0;
+    padding: 0;
+}
+body
+{
+    display: flex;
+    font-family: 'Inter', sans-serif;
+
+}
+
+
+.side
+{
+    position:static;
+    width: 4.3rem;
+    height: 100vh;
+    border-right: 2px solid rgba(0, 0, 0, 0.299);
+    background-color: #211c52;
+    
+}
+.icons
+{
+    display: flex;
+    flex-direction: column;
+    gap: 5rem;
+    padding: 1rem;
+    padding-top: 2rem;
+}
+.content
+{
+    width: 100%;
+    
+}
+
+.icons li
+{
+    list-style: none;
+}
+.icons li i{
+    color: beige;
+}
+
+ i:hover
+{
+  cursor: pointer;
+}
+.nav
+{
+    position: sticky;
+    width: 100%;
+    height: 4rem;
+    border-bottom: 1px solid rgba(0, 0, 0, 0.137);
+    
+    display: flex;
+    align-items: center;
+}
+
+.search
+{
+    position: absolute;
+    border: 1px solid rgba(0, 0, 0, 0.511);
+    border-radius: 10rem;
+    width: 20rem;
+    height: 3rem;
+    display: flex;
+    align-items: center;
+    padding-left: 1rem;
+     left: 40%;
+    right: 50%;
+}
+
+.in 
+{
+    border-style: none;
+    width: 15rem;
+    height: 3rem;
+    outline: none;
+    background: none;
+    margin-left: 5px;
+    font-size: medium;
+   
+}
+
+.accicon
+{
+    position:absolute;
+    left: 88%;
+}
+.acc 
+{
+ display: flex;
+ gap: 1rem;
+ align-items: center;
+}
+
+/* Container */
+.tooltip {
+  position: relative;
+  display: inline-block;
+  cursor: pointer;
+  font-size: 24px; /* Icon size */
+  color: #555;     /* Icon color */
+}
+
+/* Tooltip text */
+.tooltip .tooltiptext{
+  visibility: hidden;
+  width: 100px;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 8px 10px;
+  border-radius: 6px;
+  font-size: 14px;
+  font-weight: 500;
+
+  /* Position below icon */
+  position: absolute;
+  top: 130%;          /* below the icon */
+  left: 50%;
+  transform: translateX(-50%);
+
+  /* Fade-in effect */
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+/* Tooltip arrow below */
+.tooltip .tooltiptext::after {
+  content: "";
+  position: absolute;
+  bottom: 100%; /* top of tooltip */
+  left: 50%;
+  transform: translateX(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent transparent #333 transparent;
+}
+
+/* Show tooltip on hover */
+.tooltip:hover .tooltiptext {
+  visibility: visible;
+  opacity: 1;
+  transform: translateX(-50%) translateY(5px);
+}
+
+.message
+{
+      position: relative; /* For tooltip positioning */
+  
+  color: #fff;
+  cursor: pointer;
+}
+
+
+.message .tooltiptext2
+{
+     visibility: hidden;
+  background-color: #333;
+  color: #fff;
+  text-align: center;
+  padding: 6px 10px;
+  border-radius: 4px;
+  font-size: 15px;
+  white-space: nowrap;
+
+  /* Position to the right of icon */
+  position: absolute;
+  left: 110%; /* Right side */
+  top: 50%;
+  transform: translateY(-50%);
+
+  /* Animation */
+  opacity: 0;
+  transition: opacity 0.3s ease, transform 0.3s ease;
+  z-index: 10;
+}
+
+.message .tooltiptext2::after
+{
+   content: "";
+  position: absolute;
+  top: 50%;
+  left: -6px; /* Points to icon */
+  transform: translateY(-50%);
+  border-width: 6px;
+  border-style: solid;
+  border-color: transparent #333 transparent transparent;
+}
+
+.message:hover .tooltiptext2
+{
+visibility: visible;
+  opacity: 1;
+  transform: translateY(-50%) translateX(5px);
+
+}
+
+.hero
+{
+    position: sticky;
+     text-align: center;
+}
+
+.root
+{
+  display: flex;
+ 
+}
+
+.sider
+{
+  position: sticky;
+  width: 15rem;
+  height: 42.1rem;
+  
+  background-color: #f6f6e1;
+}
+
+li
+{
+  list-style: none;
+}
+.contbody
+{
+
+}
+
+.sider ul li 
+{
+  
+  font-size: 18px;
+  color: #555;
+  display:flex ;
+  align-items: center;
+  padding: 1.2rem;
+  cursor: pointer;
+}
+
+.sider ul li span
+{
+  margin-left: 10px;
+}
+
+#rendernav
+{
+  margin-left: 10px;
+}
+
+
+
+.people-page {
+  padding: 20px;
+}
+
+/* Header */
+.people-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+
+.people-header button {
+  background: #2563eb;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+/* Form */
+.person-form {
+  display: flex;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.person-form input {
+  padding: 8px;
+  flex: 1;
+}
+
+.person-form button {
+  background: #16a34a;
+  color: white;
+  border: none;
+  padding: 8px 12px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* People Cards */
+/* .people-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+  gap: 15px;
+} */
+
+

@@ -1,0 +1,149 @@
+.mail-page {
+  display: flex;
+  height: 90vh;
+  background: #f9fafb;
+}
+
+/* Sidebar */
+.mail-sidebar {
+  width: 220px;
+  background: #ffffff;
+  border-right: 1px solid #e5e7eb;
+  padding: 16px;
+}
+
+.mail-sidebar button {
+  width: 100%;
+  padding: 10px;
+  background: #2563eb;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  margin-bottom: 16px;
+  cursor: pointer;
+}
+
+.mail-sidebar ul {
+  list-style: none;
+}
+
+.mail-sidebar li {
+  padding: 10px;
+  cursor: pointer;
+  border-radius: 6px;
+}
+
+.mail-sidebar li:hover {
+  background: #f3f4f6;
+}
+
+/* Content */
+.mail-content {
+  flex: 1;
+  padding: 24px;
+}
+
+.mail-list {
+  list-style: none;
+  margin-top: 16px;
+}
+
+.mail-item {
+  background: white;
+  border: 1px solid #e5e7eb;
+  padding: 14px;
+  border-radius: 8px;
+  margin-bottom: 10px;
+  display: flex;
+  justify-content: space-between;
+  cursor: pointer;
+}
+
+.mail-item p {
+  color: #6b7280;
+  font-size: 13px;
+}
+
+.modal {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.45);
+
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  z-index: 9999;
+}
+
+.hidden {
+  display: none !important;
+}
+#composeModal .modal-content {
+  width: 520px;
+  background: #ffffff;
+  padding: 24px;
+  border-radius: 14px;
+  box-shadow: 0 25px 50px rgba(0,0,0,0.25);
+  animation: scaleUp 0.25s ease;
+}
+#mailForm input,
+#mailForm textarea {
+  width: 95%;
+  padding: 12px 14px;
+  margin-bottom: 12px;
+  font-size: 14px;
+  border-radius: 8px;
+  border: 1px solid #d1d5db;
+}
+
+#mailForm textarea {
+  resize: vertical;
+  min-height: 120px;
+}
+
+#mailForm input:focus,
+#mailForm textarea:focus {
+  outline: none;
+  border-color: #2563eb;
+  box-shadow: 0 0 0 2px rgba(37, 99, 235, 0.15);
+}
+#composeModal .modal-actions {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 16px;
+}
+
+#saveDraft {
+  background: #e5e7eb;
+  color: #111827;
+  padding: 10px 14px;
+  border-radius: 8px;
+  border: none;
+  cursor: pointer;
+}
+
+#mailForm button[type="submit"] {
+  background: #2563eb;
+  color: white;
+  padding: 10px 16px;
+  border-radius: 8px;
+  border: none;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+#mailForm button:hover {
+  opacity: 0.9;
+}
+@keyframes scaleUp {
+  from {
+    opacity: 0;
+    transform: scale(0.95);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}

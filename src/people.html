@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+     <meta charset="UTF-8" />
+    <title>People | CRM</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="../css/people.css">
+</head>
+<body>
+<div class="people-page">
+
+  <div class="people-header">
+    <button id="openModal">+ Add People</button>
+  </div>
+ <div class="modal hidden" id="peopleModal">
+  <div class="modal-content">
+    <form id="personForm">
+      <input type="text" id="name" placeholder="Full Name" required />
+      <input type="email" id="email" placeholder="Email Address" required />
+      <input type="text" id="address" placeholder="Address" required />
+
+      <div class="modal-actions">
+        <button type="button" id="closeModal">Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+  </div>
+ </div>
+
+  <!-- People List -->
+  <div id="peopleList" class="people-list">
+      <table >
+        <thead>
+          <tr class="trow">
+            <th>Name</th>
+            <th>
+              Email
+            </th>
+            <th>
+              Address
+            </th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="ttbody">
+          
+        </tbody>
+      </table>
+
+  </div>
+
+
+<!-- MODAL -->
+
+
+
+
+</body>
+</html>

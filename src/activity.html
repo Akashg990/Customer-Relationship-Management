@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/activity.css">
+</head>
+<body>
+   <div class="activity-page">
+
+  <div class="people-header">
+    <h1>Activities</h1>
+    <button id="openActivityModal">+ Schedule Activity</button>
+  </div>
+
+  <!-- Activity Table -->
+  <div class="activity-list">
+    <table>
+      <thead>
+        <tr>
+          <th>Title</th>
+          <th>Type</th>
+          <th>Related To</th>
+          <th>Date & Time</th>
+          <th>Status</th>
+          <th>Action</th>
+        </tr>
+      </thead>
+      <tbody id="activityBody"></tbody>
+    </table>
+  </div>
+</div>
+
+<!-- MODAL -->
+<div class="modal hidden" id="activityModal">
+  <div class="modal-content">
+
+    <h2>Schedule Activity</h2>
+
+    <form id="activityForm">
+      <input id="activityTitle" placeholder="Activity Title" required />
+
+      <select id="activityType">
+        <option>Call</option>
+        <option>Meeting</option>
+        <option>Follow Up</option>
+      </select>
+
+      <select id="activityRelatedTo">
+        <option value="People">People</option>
+        <option value="Organization">Organization</option>
+      </select>
+
+      <input id="relatedName" placeholder="Person / Organization Name" required />
+      <input type="datetime-local" id="activityDate" required />
+
+      <div class="modal-actions">
+        <button type="button" id="closeActivityModal">Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+</body>
+</html>

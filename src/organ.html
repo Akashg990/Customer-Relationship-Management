@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../css/people.css">
+    
+</head>
+<body>
+ <div class="organizations-page">
+
+  <div class="people-header">
+   
+    <button id="openOrgModal">+ Add Organization</button>
+  </div>
+
+  <div class="modal hidden" id="organizationModal">
+  <div class="modal-content">
+   
+
+    <form id="organizationForm">
+      <input type="text" class="iden" id="orgName" placeholder="Organization Name" required />
+      <input type="text"class="iden" id="orgOwner" placeholder="Owner Name" required />
+      <input type="date" class="iden" id="orgDate" required />
+
+      <div class="modal-actions">
+        <button type="button" id="closeOrgModal">Cancel</button>
+        <button type="submit">Save</button>
+      </div>
+    </form>
+
+  </div>
+</div>
+
+
+  <!-- Organization List -->
+  <div id="organizationList" class="people-list">
+      <table >
+        <thead>
+          <tr class="trow">
+            <th>Name</th>
+            <th>
+              Owner
+            </th>
+            
+            <th>
+                closed deals
+            </th>
+            <th>opened deals</th>
+            <th>
+              Added On
+            </th>
+            <th>Action</th>
+          </tr>
+        </thead>
+        <tbody id="ttbody">
+            
+        </tbody>
+      </table>
+  </div>
+ 
+</div>
+
+<!-- MODAL -->
+
+</body>
+</html>
